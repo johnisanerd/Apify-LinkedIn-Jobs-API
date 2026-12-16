@@ -161,6 +161,14 @@ No. It reads public LinkedIn pages only, the ones anyone can open while signed o
 
 ---
 
+<!-- one-click-install:start -->
+## One-click install
+
+Add the LinkedIn Jobs API to your editor as an MCP server in one click. Each button carries only the server URL; your client opens Apify's sign-in on first use, so no token goes in the link.
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=linkedin-jobs-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWFjdG9ycyxkb2NzLGpvaG52Yy9saW5rZWRpbi1qb2JzLWFwaSJ9) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=linkedin-jobs-api&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Flinkedin-jobs-api%22%7D) [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=linkedin-jobs-api&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cdocs%2Cjohnvc%2Flinkedin-jobs-api%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) [![Add to Replit](https://replit.com/badge?caption=Add%20to%20Replit)](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IkxpbmtlZEluIEpvYnMgQVBJIiwiYmFzZVVybCI6Imh0dHBzOi8vbWNwLmFwaWZ5LmNvbS8%2FdG9vbHM9YWN0b3JzLGRvY3Msam9obnZjL2xpbmtlZGluLWpvYnMtYXBpIn0%3D)
+<!-- one-click-install:end -->
+
 ## Install in Claude Cowork Desktop
 
 ![Install in Claude Cowork Desktop](https://raw.githubusercontent.com/johnisanerd/ApifyPublicData/main/assets/guides/install_mcp_into_claude_desktop.png)
